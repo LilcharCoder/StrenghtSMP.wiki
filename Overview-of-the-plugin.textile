@@ -1,0 +1,41 @@
+QUICK SUMMARY OF THE PLUGIN:
+
+A Minecraft Paper plugin where every player kill permanently increases your Strength level — but losing all your lives means losing it all.
+Designed for competitive SMPs that reward skill, teamwork, and survival.
+
+
+COMMANDS (WIP):
+
+/strengthstats | View your current Strength level and kill count. | strengthsmp.stats
+/revive <player> | Revive an eliminated player (if enabled). | strengthsmp.revive
+/resetstrength <player> | Reset a player’s buffs or data. | strengthsmp.admin
+
+CONFIGURATION EXAMPLE:
+
+max-lives: 3
+ban-on-death: true
+strength-per-kill: 1
+revive-item: NETHER_STAR
+messages:
+  gained-strength: "&cYou feel stronger! Strength increased to level %level%."
+  lost-all-lives: "&4You have lost all your strength!"
+
+DATA SAVING:
+
+Player stats are stored using the Bukkit PersistentData API.
+Saved data includes:
+
+* Kill Count
+* Strength Level
+* Remaining Lives
+
+COMPATIBILITY:
+
+Minecraft Version: 1.20+
+Server Type: Paper / Spigot
+Tested Plugins: EssentialsX, LuckPerms, Vault
+
+LICENSE:
+
+This plugin is open-source under the MIT License.
+Feel free to modify, share, and use it in your own SMPs.
