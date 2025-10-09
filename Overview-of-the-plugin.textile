@@ -10,7 +10,7 @@ COMMANDS (WIP):
 /revive <player> | Revive an eliminated player (if enabled). | strengthsmp.revive
 /resetstrength <player> | Reset a player’s buffs or data. | strengthsmp.admin
 
-CONFIGURATION EXAMPLE:
+CONFIGURATION EXAMPLE (WIP):
 
 max-lives: 3
 ban-on-death: true
